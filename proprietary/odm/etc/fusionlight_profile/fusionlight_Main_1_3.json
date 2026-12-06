@@ -1,0 +1,2446 @@
+{
+  "CCTLowLuxLimit": 30,
+  "CCTHighLuxLimit": 4500,
+  "CCTMaxLeakRatioThreshold": 1000.0,
+  "CCTLeakRatioThreshold": 1000.0,
+  "CCTPureColorRGBDeltaMax": 2,
+  "CCTPureWhiteRGBMin": 215,
+  "CCTPureBlackRGBMin": 32,
+  "CCTPureBlackRGBMax": 38,
+  "CCTPureColorParameter": [
+    {
+      "PureColorId": 0,
+      "PureColorName": "GREY_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 1,
+      "PureColorName": "RED_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 2,
+      "PureColorName": "GREEN_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 3,
+      "PureColorName": "BLUE_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 4,
+      "PureColorName": "YELLOW_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 5,
+      "PureColorName": "PURPLE_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 6,
+      "PureColorName": "CYAN_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 7,
+      "PureColorName": "WHITE_BLACK_SCREEN",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    },
+    {
+      "PureColorId": 8,
+      "PureColorName": "LOW_COLOR_SCALE",
+      "ColorScaleMax": 0,
+      "GreyScaleDeltaThreshold": 0,
+      "ColorScaleRatioMin": 0.0,
+      "ColorScaleRatioMax": 0.0,
+      "LeakRatioMin": 0.0,
+      "LeakRatioMax": 0.0
+    }
+  ],
+  "CCTCoeffLIR": [
+    {
+      "Level": 0,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 0,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 0,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    },
+    {
+      "Level": 1,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 1,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 1,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    },
+    {
+      "Level": 2,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 2,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 2,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    }
+  ],
+  "L_CCTCoeffLIR": [
+    {
+      "Level": 0,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 0,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 0,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    },
+    {
+      "Level": 1,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 1,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 1,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    },
+    {
+      "Level": 2,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 2,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 2,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    }
+  ],
+  "M_CCTCoeffLIR": [
+    {
+      "Level": 0,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 0,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 0,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    },
+    {
+      "Level": 1,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 1,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 1,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    },
+    {
+      "Level": 2,
+      "Component": 0,
+      "ChannelR": "-0.032243448",
+      "ChannelG": "-0.036245771",
+      "ChannelB": "-0.027938956",
+      "ChannelC": "0.047272596"
+    },
+    {
+      "Level": 2,
+      "Component": 1,
+      "ChannelR": "-0.026919236",
+      "ChannelG": "-0.018477086",
+      "ChannelB": "-0.02172137",
+      "ChannelC": "0.036138677"
+    },
+    {
+      "Level": 2,
+      "Component": 2,
+      "ChannelR": "-0.072887907",
+      "ChannelG": "-0.085255565",
+      "ChannelB": "0.025227333",
+      "ChannelC": "0.075653152"
+    }
+  ],
+  "CCTCoeffHIR": [
+    {
+      "Level": 0,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 0,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 0,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    },
+    {
+      "Level": 1,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 1,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 1,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    },
+    {
+      "Level": 2,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 2,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 2,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    }
+  ],
+  "L_CCTCoeffHIR": [
+    {
+      "Level": 0,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 0,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 0,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    },
+    {
+      "Level": 1,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 1,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 1,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    },
+    {
+      "Level": 2,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 2,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 2,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    }
+  ],
+  "M_CCTCoeffHIR": [
+    {
+      "Level": 0,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 0,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 0,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    },
+    {
+      "Level": 1,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 1,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 1,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    },
+    {
+      "Level": 2,
+      "Component": 0,
+      "ChannelR": "-0.000683424",
+      "ChannelG": "0.061921715",
+      "ChannelB": "-0.047941756",
+      "ChannelC": "-0.00302357"
+    },
+    {
+      "Level": 2,
+      "Component": 1,
+      "ChannelR": "-0.004810342",
+      "ChannelG": "0.058896194",
+      "ChannelB": "-0.04417401",
+      "ChannelC": "-0.000195888"
+    },
+    {
+      "Level": 2,
+      "Component": 2,
+      "ChannelR": "-0.026839012",
+      "ChannelG": "-0.010208215",
+      "ChannelB": "0.027234138",
+      "ChannelC": "0.019227326"
+    }
+  ],
+  "CCTSegmentType": 4,
+  "CCTSegmentRange": [
+    {
+      "Level": 0,
+      "LuxMin": 30,
+      "LuxMax": 60,
+      "CCTMaxLeakRatioThreshold": 0.3,
+      "CCTLeakRatioThreshold": 0.3
+    },
+    {
+      "Level": 1,
+      "LuxMin": 61,
+      "LuxMax": 100,
+      "CCTMaxLeakRatioThreshold": 0.2,
+      "CCTLeakRatioThreshold": 0.2
+    },
+    {
+      "Level": 2,
+      "LuxMin": 101,
+      "LuxMax": 200,
+      "CCTMaxLeakRatioThreshold": 0.26,
+      "CCTLeakRatioThreshold": 0.26
+    },
+    {
+      "Level": 3,
+      "LuxMin": 201,
+      "LuxMax": 500,
+      "CCTMaxLeakRatioThreshold": 0.5,
+      "CCTLeakRatioThreshold": 0.5
+    },
+    {
+      "Level": 4,
+      "LuxMin": 501,
+      "LuxMax": 4500,
+      "CCTMaxLeakRatioThreshold": 0.55,
+      "CCTLeakRatioThreshold": 0.55
+    }
+  ],
+  "CCTSegmentPureColorParameter": [
+    {
+      "Level": 0,
+      "CCTPureColorParameter": [
+        {
+          "PureColorId": 0,
+          "PureColorName": "GREY_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 64,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.3,
+          "LeakRatioMax": 1.35
+        },
+        {
+          "PureColorId": 1,
+          "PureColorName": "RED_SCREEN",
+          "ColorScaleMax": 160,
+          "GreyScaleDeltaThreshold": 30,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 2,
+          "PureColorName": "GREEN_SCREEN",
+          "ColorScaleMax": 180,
+          "GreyScaleDeltaThreshold": 50,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 3.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 3,
+          "PureColorName": "BLUE_SCREEN",
+          "ColorScaleMax": 132,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 4,
+          "PureColorName": "YELLOW_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 5,
+          "PureColorName": "PURPLE_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 6,
+          "PureColorName": "CYAN_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 20,
+          "ColorScaleRatioMin": 1.2,
+          "ColorScaleRatioMax": 2.4,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 7,
+          "PureColorName": "WHITE_BLACK_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 64,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.3,
+          "LeakRatioMax": 1.35
+        },
+        {
+          "PureColorId": 8,
+          "PureColorName": "LOW_COLOR_SCALE",
+          "ColorScaleMax": 120,
+          "GreyScaleDeltaThreshold": 240,
+          "ColorScaleRatioMin": 160.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.3,
+          "LeakRatioMax": 2.0
+        }
+      ]
+    },
+    {
+      "Level": 1,
+      "CCTPureColorParameter": [
+        {
+          "PureColorId": 0,
+          "PureColorName": "GREY_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 64,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.2,
+          "LeakRatioMax": 1.6
+        },
+        {
+          "PureColorId": 1,
+          "PureColorName": "RED_SCREEN",
+          "ColorScaleMax": 160,
+          "GreyScaleDeltaThreshold": 30,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 2,
+          "PureColorName": "GREEN_SCREEN",
+          "ColorScaleMax": 180,
+          "GreyScaleDeltaThreshold": 50,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 3.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 3,
+          "PureColorName": "BLUE_SCREEN",
+          "ColorScaleMax": 132,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 4,
+          "PureColorName": "YELLOW_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 5,
+          "PureColorName": "PURPLE_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 6,
+          "PureColorName": "CYAN_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 20,
+          "ColorScaleRatioMin": 1.2,
+          "ColorScaleRatioMax": 2.4,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 7,
+          "PureColorName": "WHITE_BLACK_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 64,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.2,
+          "LeakRatioMax": 1.6
+        },
+        {
+          "PureColorId": 8,
+          "PureColorName": "LOW_COLOR_SCALE",
+          "ColorScaleMax": 144,
+          "GreyScaleDeltaThreshold": 240,
+          "ColorScaleRatioMin": 240.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.2,
+          "LeakRatioMax": 2.8
+        }
+      ]
+    },
+    {
+      "Level": 2,
+      "CCTPureColorParameter": [
+        {
+          "PureColorId": 0,
+          "PureColorName": "GREY_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 128,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.26,
+          "LeakRatioMax": 1.3
+        },
+        {
+          "PureColorId": 1,
+          "PureColorName": "RED_SCREEN",
+          "ColorScaleMax": 160,
+          "GreyScaleDeltaThreshold": 30,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 2,
+          "PureColorName": "GREEN_SCREEN",
+          "ColorScaleMax": 180,
+          "GreyScaleDeltaThreshold": 50,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 3.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 3,
+          "PureColorName": "BLUE_SCREEN",
+          "ColorScaleMax": 132,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 4,
+          "PureColorName": "YELLOW_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 5,
+          "PureColorName": "PURPLE_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 6,
+          "PureColorName": "CYAN_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 20,
+          "ColorScaleRatioMin": 1.2,
+          "ColorScaleRatioMax": 2.4,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 7,
+          "PureColorName": "WHITE_BLACK_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 128,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.26,
+          "LeakRatioMax": 1.3
+        },
+        {
+          "PureColorId": 8,
+          "PureColorName": "LOW_COLOR_SCALE",
+          "ColorScaleMax": 240,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 255.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.3,
+          "LeakRatioMax": 1.8
+        }
+      ]
+    },
+    {
+      "Level": 3,
+      "CCTPureColorParameter": [
+        {
+          "PureColorId": 0,
+          "PureColorName": "GREY_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.5,
+          "LeakRatioMax": 2.0
+        },
+        {
+          "PureColorId": 1,
+          "PureColorName": "RED_SCREEN",
+          "ColorScaleMax": 160,
+          "GreyScaleDeltaThreshold": 30,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 2,
+          "PureColorName": "GREEN_SCREEN",
+          "ColorScaleMax": 180,
+          "GreyScaleDeltaThreshold": 50,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 3.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 3,
+          "PureColorName": "BLUE_SCREEN",
+          "ColorScaleMax": 132,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 4,
+          "PureColorName": "YELLOW_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 5,
+          "PureColorName": "PURPLE_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 6,
+          "PureColorName": "CYAN_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 20,
+          "ColorScaleRatioMin": 1.2,
+          "ColorScaleRatioMax": 2.4,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 7,
+          "PureColorName": "WHITE_BLACK_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.5,
+          "LeakRatioMax": 2.0
+        },
+        {
+          "PureColorId": 8,
+          "PureColorName": "LOW_COLOR_SCALE",
+          "ColorScaleMax": 255,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 255.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.5,
+          "LeakRatioMax": 2.0
+        }
+      ]
+    },
+    {
+      "Level": 4,
+      "CCTPureColorParameter": [
+        {
+          "PureColorId": 0,
+          "PureColorName": "GREY_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.55,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 1,
+          "PureColorName": "RED_SCREEN",
+          "ColorScaleMax": 160,
+          "GreyScaleDeltaThreshold": 30,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 2,
+          "PureColorName": "GREEN_SCREEN",
+          "ColorScaleMax": 180,
+          "GreyScaleDeltaThreshold": 50,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 3.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 3,
+          "PureColorName": "BLUE_SCREEN",
+          "ColorScaleMax": 132,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 2.0,
+          "ColorScaleRatioMax": 6.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 4,
+          "PureColorName": "YELLOW_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 5,
+          "PureColorName": "PURPLE_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 15,
+          "ColorScaleRatioMin": 1.5,
+          "ColorScaleRatioMax": 4.0,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 1.0
+        },
+        {
+          "PureColorId": 6,
+          "PureColorName": "CYAN_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 20,
+          "ColorScaleRatioMin": 1.2,
+          "ColorScaleRatioMax": 2.4,
+          "LeakRatioMin": 0.4,
+          "LeakRatioMax": 0.5
+        },
+        {
+          "PureColorId": 7,
+          "PureColorName": "WHITE_BLACK_SCREEN",
+          "ColorScaleMax": 0,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 0.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.3,
+          "LeakRatioMax": 1.35
+        },
+        {
+          "PureColorId": 8,
+          "PureColorName": "LOW_COLOR_SCALE",
+          "ColorScaleMax": 255,
+          "GreyScaleDeltaThreshold": 255,
+          "ColorScaleRatioMin": 255.0,
+          "ColorScaleRatioMax": 0.0,
+          "LeakRatioMin": 0.55,
+          "LeakRatioMax": 1.0
+        }
+      ]
+    }
+  ],
+  "L_Golden": [
+    {
+      "Channel": 0,
+      "RGolden": "3778.7",
+      "GGolden": "1970.05",
+      "BGolden": "83.05",
+      "WGolden": "5997.15"
+    },
+    {
+      "Channel": 1,
+      "RGolden": "383.55",
+      "GGolden": "4384.5",
+      "BGolden": "264",
+      "WGolden": "5080.25"
+    },
+    {
+      "Channel": 2,
+      "RGolden": "291.1",
+      "GGolden": "1340.25",
+      "BGolden": "728.2",
+      "WGolden": "2402.05"
+    },
+    {
+      "Channel": 3,
+      "RGolden": "3888.95",
+      "GGolden": "6784.75",
+      "BGolden": "968.8",
+      "WGolden": "11961.3"
+    }
+  ],
+  "M_Golden": [
+    {
+      "Channel": 0,
+      "RGolden": "9078.4",
+      "GGolden": "4249.3",
+      "BGolden": "233.8",
+      "WGolden": "13741.4"
+    },
+    {
+      "Channel": 1,
+      "RGolden": "900.9",
+      "GGolden": "9987",
+      "BGolden": "755.4",
+      "WGolden": "11339.9"
+    },
+    {
+      "Channel": 2,
+      "RGolden": "689.75",
+      "GGolden": "3174.5",
+      "BGolden": "2073.6",
+      "WGolden": "5973.75"
+    },
+    {
+      "Channel": 3,
+      "RGolden": "9414.05",
+      "GGolden": "15347.9",
+      "BGolden": "2759.75",
+      "WGolden": "27715.85"
+    }
+  ],
+  "L_GreyScale": [
+    {
+      "Channel": 0,
+      "RGreyscale": "0.64243011140858400000",
+      "GGreyscale": "0.34445729963475400000",
+      "BGreyscale": "0.01311258895666260000"
+    },
+    {
+      "Channel": 1,
+      "RGreyscale": "0.07868708781847620000",
+      "GGreyscale": "0.87096749861294200000",
+      "BGreyscale": "0.05034541356858190000"
+    },
+    {
+      "Channel": 2,
+      "RGreyscale": "0.12660887155193600000",
+      "GGreyscale": "0.58148892086265400000",
+      "BGreyscale": "0.29190220758541000000"
+    },
+    {
+      "Channel": 3,
+      "RGreyscale": "0.33422497680380700000",
+      "GGreyscale": "0.58859998638326600000",
+      "BGreyscale": "0.07717503681292690000"
+    }
+  ],
+  "M_GreyScale": [
+    {
+      "Channel": 0,
+      "RGreyscale": "0.66310027630211600000",
+      "GGreyscale": "0.32057167534858900000",
+      "BGreyscale": "0.01632804834929450000"
+    },
+    {
+      "Channel": 1,
+      "RGreyscale": "0.07715708157991250000",
+      "GGreyscale": "0.86087071731032600000",
+      "BGreyscale": "0.06197220110976160000"
+    },
+    {
+      "Channel": 2,
+      "RGreyscale": "0.11784444556908900000",
+      "GGreyscale": "0.54550707509529600000",
+      "BGreyscale": "0.33664847933561500000"
+    },
+    {
+      "Channel": 3,
+      "RGreyscale": "0.33805093408734900000",
+      "GGreyscale": "0.56723911318599200000",
+      "BGreyscale": "0.09470995272665920000"
+    }
+  ],
+  "L_RParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "-0.00003257661607284130",
+      "Parameter2": "0.05046263908827410000",
+      "Parameter1": "4.00395280731222000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "-0.00001406242707209830",
+      "Parameter2": "0.02070710721853870000",
+      "Parameter1": "3.37192624252058000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00000061328046881932",
+      "Parameter2": "0.00112307071273173000",
+      "Parameter1": "-0.00292391238973651000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00005528225137291880",
+      "Parameter2": "0.02547479613784890000",
+      "Parameter1": "-3.62855778627402000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "M_RParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00009153951134722610",
+      "Parameter2": "0.08264699342082260000",
+      "Parameter1": "8.86591954592848000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00000925242971748984",
+      "Parameter2": "0.03910705549724830000",
+      "Parameter1": "6.17691441127384000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00000291793910635778",
+      "Parameter2": "0.00291321311218644000",
+      "Parameter1": "-0.00851717636948854000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00007734190499955630",
+      "Parameter2": "0.03156983304219370000",
+      "Parameter1": "-3.89061468063388000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "L_GParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "-0.00000676613680974960",
+      "Parameter2": "0.00593126090612843000",
+      "Parameter1": "0.41303261719985300000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "-0.00003536066951044530",
+      "Parameter2": "0.05668803095098810000",
+      "Parameter1": "4.56946141519529000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00000155513973744503",
+      "Parameter2": "0.00375395028420507000",
+      "Parameter1": "-0.01729512621821350000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00003383334416347900",
+      "Parameter2": "0.01926090566700130000",
+      "Parameter1": "-2.99267316591872000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "M_GParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00000637459699914641",
+      "Parameter2": "0.00782379288511761000",
+      "Parameter1": "1.05943533484882000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00001173704529759380",
+      "Parameter2": "0.11277097560483600000",
+      "Parameter1": "9.09412997633259000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00000959304668697464",
+      "Parameter2": "0.00911420979385741000",
+      "Parameter1": "0.00575343270618074000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00006387923929254400",
+      "Parameter2": "0.03196420992877100000",
+      "Parameter1": "-3.76018043390577000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "L_BParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "-0.00000375398310329763",
+      "Parameter2": "0.00408312623005779000",
+      "Parameter1": "0.33330831675164700000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "-0.00000895259038478122",
+      "Parameter2": "0.01760324854921610000",
+      "Parameter1": "1.36832304282923000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00000705663137389462",
+      "Parameter2": "0.00915969720354595000",
+      "Parameter1": "0.04982022192547240000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00001076108795717230",
+      "Parameter2": "0.00590326464934995000",
+      "Parameter1": "-0.93257425985573300000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "M_BParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00000619127986284598",
+      "Parameter2": "0.00599293694913569000",
+      "Parameter1": "0.76123994867387000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00000880474826453561",
+      "Parameter2": "0.03591422599962390000",
+      "Parameter1": "2.68637968488265000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00002673041421812490",
+      "Parameter2": "0.02501109825043570000",
+      "Parameter1": "-0.01303205362395610000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00002330976253299250",
+      "Parameter2": "0.01059770107998710000",
+      "Parameter1": "-1.23443391486521000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "L_CParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "-0.00003648913907866010",
+      "Parameter2": "0.05251711143686500000",
+      "Parameter1": "4.18250557019466000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "-0.00005484527604577960",
+      "Parameter2": "0.08554408259855730000",
+      "Parameter1": "8.40447989288229000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00000869701714262227",
+      "Parameter2": "0.01243737671163650000",
+      "Parameter1": "0.05224591479145980000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00008949017309739480",
+      "Parameter2": "0.04529247901740420000",
+      "Parameter1": "-6.76741918494436000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "M_CParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00009243955581486820",
+      "Parameter2": "0.08396411445263160000",
+      "Parameter1": "9.38777248872798000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00002271993505763290",
+      "Parameter2": "0.16786819513638800000",
+      "Parameter1": "16.26733036241580000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00003689945649838130",
+      "Parameter2": "0.03285307636159540000",
+      "Parameter1": "0.02838284851081590000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00014510157767204000",
+      "Parameter2": "0.06513669012234200000",
+      "Parameter1": "-7.85057943602950000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "L_IRBrightness": [
+    {
+      "Level": 0,
+      "BrightnessMin": -1,
+      "BrightnessMax": 593
+    },
+    {
+      "Level": 1,
+      "BrightnessMin": 593,
+      "BrightnessMax": 1000
+    },
+    {
+      "Level": 2,
+      "BrightnessMin": 1000,
+      "BrightnessMax": 1163
+    }
+  ],
+  "M_IRBrightness": [
+    {
+      "Level": 0,
+      "BrightnessMin": 1163,
+      "BrightnessMax": 1250
+    },
+    {
+      "Level": 1,
+      "BrightnessMin": 1250,
+      "BrightnessMax": 1750
+    },
+    {
+      "Level": 2,
+      "BrightnessMin": 1750,
+      "BrightnessMax": 1866
+    }
+  ],
+  "L_LuxCoeffLIR": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    }
+  ],
+  "M_LuxCoeffLIR": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.027577347",
+      "ChannelG": "-0.019795689",
+      "ChannelB": "-0.021989242",
+      "ChannelC": "0.037043437"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "-0.027577347",
+      "ChannelG": "-0.019795689",
+      "ChannelB": "-0.021989242",
+      "ChannelC": "0.037043437"
+    }
+  ],
+  "L_LuxCoeffHIR": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    }
+  ],
+  "M_LuxCoeffHIR": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    }
+  ],
+  "L_LuxCoeffSuperHIR": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    }
+  ],
+  "M_LuxCoeffSuperHIR": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "0.002023288",
+      "ChannelG": "0.005778514",
+      "ChannelB": "0.002454852",
+      "ChannelC": "0.004063477"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "0.002023288",
+      "ChannelG": "0.005778514",
+      "ChannelB": "0.002454852",
+      "ChannelC": "0.004063477"
+    }
+  ],
+  "Golden": [
+    {
+      "Channel": 0,
+      "RGolden": "31834.65",
+      "GGolden": "12884.1",
+      "BGolden": "935.9",
+      "WGolden": "46712.2"
+    },
+    {
+      "Channel": 1,
+      "RGolden": "2987.1",
+      "GGolden": "32450.1",
+      "BGolden": "2966.5",
+      "WGolden": "37811.2"
+    },
+    {
+      "Channel": 2,
+      "RGolden": "2300",
+      "GGolden": "10720.3",
+      "BGolden": "8300.2",
+      "WGolden": "21503.55"
+    },
+    {
+      "Channel": 3,
+      "RGolden": "32240.45",
+      "GGolden": "49876.95",
+      "BGolden": "10970.8",
+      "WGolden": "93920.6"
+    }
+  ],
+  "GreyScale": [
+    {
+      "Channel": 0,
+      "RGreyscale": "0.68563820799092200000",
+      "GGreyscale": "0.29459487820077100000",
+      "BGreyscale": "0.01976691380830610000"
+    },
+    {
+      "Channel": 1,
+      "RGreyscale": "0.07672014485875470000",
+      "GGreyscale": "0.84863772991576500000",
+      "BGreyscale": "0.07464212522548050000"
+    },
+    {
+      "Channel": 2,
+      "RGreyscale": "0.11013919946960600000",
+      "GGreyscale": "0.51167574301095900000",
+      "BGreyscale": "0.37818505751943400000"
+    },
+    {
+      "Channel": 3,
+      "RGreyscale": "0.34347324842453100000",
+      "GGreyscale": "0.54334151175040600000",
+      "BGreyscale": "0.11318523982506300000"
+    }
+  ],
+  "RParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00044920632655071300",
+      "Parameter2": "0.29925397986371500000",
+      "Parameter1": "16.68920975890670000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00012021751699138800",
+      "Parameter2": "0.12143350092072100000",
+      "Parameter1": "12.25500352295440000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00001463156250789790",
+      "Parameter2": "0.01052141605831160000",
+      "Parameter1": "-0.01722557300832880000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00015976001027135400",
+      "Parameter2": "0.04687550612723450000",
+      "Parameter1": "-5.30362306669947000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "GParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00004781189728574950",
+      "Parameter2": "0.02504059842611640000",
+      "Parameter1": "2.01566451723206000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00030689246526450100",
+      "Parameter2": "0.33627523983975300000",
+      "Parameter1": "20.00515364578460000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00004820096883253710",
+      "Parameter2": "0.03263289724027610000",
+      "Parameter1": "0.06136350715132350000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00010835383982525600",
+      "Parameter2": "0.05120389183844570000",
+      "Parameter1": "-4.69520979580017000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "BParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00003257884357020020",
+      "Parameter2": "0.02129766380608810000",
+      "Parameter1": "1.41699689640493000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00011400449635595100",
+      "Parameter2": "0.11057133389008900000",
+      "Parameter1": "5.82717867808376000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00013715706969420700",
+      "Parameter2": "0.08905966924851070000",
+      "Parameter1": "0.13850226669652100000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00003158124250196000",
+      "Parameter2": "0.01216004243230270000",
+      "Parameter1": "-1.22982524335908000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "CParameters": [
+    {
+      "Color": 0,
+      "Parameter3": "0.00046611072975072800",
+      "Parameter2": "0.30197331875935500000",
+      "Parameter1": "17.62255647598440000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 1,
+      "Parameter3": "0.00047525806993627000",
+      "Parameter2": "0.50474209364422700000",
+      "Parameter1": "34.59021799371270000000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 2,
+      "Parameter3": "0.00018225925779420600",
+      "Parameter2": "0.11873574326706500000",
+      "Parameter1": "0.18498630436879100000",
+      "Parameter0": "0.00000000000000000000"
+    },
+    {
+      "Color": 3,
+      "Parameter3": "-0.00022360813068265200",
+      "Parameter2": "0.08367774949726810000",
+      "Parameter1": "-9.10806729154282000000",
+      "Parameter0": "0.00000000000000000000"
+    }
+  ],
+  "IRThreshold": [
+    {
+      "Level": 0,
+      "IR_Ratio_Min": 0.0,
+      "IR_Ratio_Max": 0.09
+    },
+    {
+      "Level": 1,
+      "IR_Ratio_Min": 0.09,
+      "IR_Ratio_Max": 1.0
+    },
+    {
+      "Level": 2,
+      "IR_Ratio_Min": 1.0,
+      "IR_Ratio_Max": 100.0
+    }
+  ],
+  "IRBrightness": [
+    {
+      "Level": 0,
+      "BrightnessMin": 1866,
+      "BrightnessMax": 3032
+    },
+    {
+      "Level": 1,
+      "BrightnessMin": 3032,
+      "BrightnessMax": 3515
+    },
+    {
+      "Level": 2,
+      "BrightnessMin": 3515,
+      "BrightnessMax": 4095
+    }
+  ],
+  "LuxCoeffLIR": [
+    {
+      "Level": 0,
+      "ChannelR": "-0.027577347",
+      "ChannelG": "-0.019795689",
+      "ChannelB": "-0.021989242",
+      "ChannelC": "0.037043437"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.027577347",
+      "ChannelG": "-0.019795689",
+      "ChannelB": "-0.021989242",
+      "ChannelC": "0.037043437"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "-0.027577347",
+      "ChannelG": "-0.019795689",
+      "ChannelB": "-0.021989242",
+      "ChannelC": "0.037043437"
+    }
+  ],
+  "LuxCoeffHIR": [
+    {
+      "Level": 0,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    }
+  ],
+  "LuxCoeffSuperHIR": [
+    {
+      "Level": 0,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    },
+    {
+      "Level": 2,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    }
+  ],
+  "LinearityType": 6,
+  "LinearityBrightnessRange": [
+    {
+      "Level": 0,
+      "BrightnessMin": 0,
+      "BrightnessMax": 441
+    },
+    {
+      "Level": 1,
+      "BrightnessMin": 441,
+      "BrightnessMax": 771
+    },
+    {
+      "Level": 2,
+      "BrightnessMin": 771,
+      "BrightnessMax": 986
+    },
+    {
+      "Level": 3,
+      "BrightnessMin": 986,
+      "BrightnessMax": 1163
+    },
+    {
+      "Level": 4,
+      "BrightnessMin": 1163,
+      "BrightnessMax": 1386
+    },
+    {
+      "Level": 5,
+      "BrightnessMin": 1386,
+      "BrightnessMax": 1866
+    },
+    {
+      "Level": 6,
+      "BrightnessMin": 1866,
+      "BrightnessMax": 2850
+    },
+    {
+      "Level": 7,
+      "BrightnessMin": 2850,
+      "BrightnessMax": 3515
+    },
+    {
+      "Level": 8,
+      "BrightnessMin": 3515,
+      "BrightnessMax": 4095
+    }
+  ],
+  "Linearity": [
+    {
+      "Function": 0,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "0.00000000063424932362",
+          "Parameter1": "0.00000026849328305407",
+          "Parameter2": "0.00009090164286040550",
+          "Parameter3": "0.10100118353650600000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "0.00000000053856442319",
+          "Parameter1": "0.00000029493294671084",
+          "Parameter2": "0.00010210946715093300",
+          "Parameter3": "0.09922452077774260000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "0.00000000066756375597",
+          "Parameter1": "0.00000023804874748094",
+          "Parameter2": "0.00008463965536878220",
+          "Parameter3": "0.08062900406514490000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "0.00000000060705236550",
+          "Parameter1": "0.00000026884894959667",
+          "Parameter2": "0.00009576326074664140",
+          "Parameter3": "0.09716912068832790000"
+        }
+      ]
+    },
+    {
+      "Function": 1,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "-0.00000000032760265713",
+          "Parameter1": "0.00000089457287830237",
+          "Parameter2": "0.00012231033027587300",
+          "Parameter3": "0.04640474033790480000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "-0.00000000041236767148",
+          "Parameter1": "0.00000104694702743157",
+          "Parameter2": "0.00003737146934944040",
+          "Parameter3": "0.06227215954899200000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "-0.00000000012042016432",
+          "Parameter1": "0.00000059660429078817",
+          "Parameter2": "0.00026829949494653700",
+          "Parameter3": "-0.00443207017250134000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "-0.00000000027509676637",
+          "Parameter1": "0.00000080711344134080",
+          "Parameter2": "0.00017397876781953800",
+          "Parameter3": "0.03224466736347310000"
+        }
+      ]
+    },
+    {
+      "Function": 2,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "-0.00000000131262203806",
+          "Parameter1": "0.00000354427280894412",
+          "Parameter2": "-0.00195674838446235000",
+          "Parameter3": "0.52529993155332100000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "-0.00000000137512350517",
+          "Parameter1": "0.00000369808171478972",
+          "Parameter2": "-0.00209402006679714000",
+          "Parameter3": "0.57028284415964000000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "0.00000000013591099960",
+          "Parameter1": "-0.00000022773168242860",
+          "Parameter2": "0.00133680667550016000",
+          "Parameter3": "-0.45709252108937400000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "-0.00000000144570003257",
+          "Parameter1": "0.00000393065794686302",
+          "Parameter2": "-0.00232397520826723000",
+          "Parameter3": "0.63757993455111700000"
+        }
+      ]
+    },
+    {
+      "Function": 3,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "-0.00000000236758825224",
+          "Parameter1": "0.00000744033667276238",
+          "Parameter2": "-0.00656415449728163000",
+          "Parameter3": "2.29299833622253000000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "-0.00000000241906619273",
+          "Parameter1": "0.00000755439703314905",
+          "Parameter2": "-0.00661325287207385000",
+          "Parameter3": "2.27852842415999000000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "-0.00000000309195447768",
+          "Parameter1": "0.00000979036144095504",
+          "Parameter2": "-0.00900087190609681000",
+          "Parameter3": "3.09074036155285000000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "-0.00000000242750201293",
+          "Parameter1": "0.00000765850463904844",
+          "Parameter2": "-0.00680312828532216000",
+          "Parameter3": "2.37192298556139000000"
+        }
+      ]
+    },
+    {
+      "Function": 4,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "0.00000000033588371784",
+          "Parameter1": "-0.00000093521049161328",
+          "Parameter2": "0.00135942144732442000",
+          "Parameter3": "-0.40725190015885800000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "0.00000000011527840078",
+          "Parameter1": "-0.00000008500701337127",
+          "Parameter2": "0.00026587563669198500",
+          "Parameter3": "0.06348343590027220000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "0.00000000073534743686",
+          "Parameter1": "-0.00000244443468992425",
+          "Parameter2": "0.00328079602182210000",
+          "Parameter3": "-1.26046793276180000000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "0.00000000013833924949",
+          "Parameter1": "-0.00000017997155269684",
+          "Parameter2": "0.00040072881546409100",
+          "Parameter3": "-0.00778514333207114000"
+        }
+      ]
+    },
+    {
+      "Function": 5,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "0.00000000005579900453",
+          "Parameter1": "0.00000013038259238272",
+          "Parameter2": "0.00001613287997769350",
+          "Parameter3": "0.15298589656526500000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "0.00000000003909022053",
+          "Parameter1": "0.00000021419968451620",
+          "Parameter2": "-0.00012507663076526100",
+          "Parameter3": "0.23338779600656100000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "0.00000000002786579262",
+          "Parameter1": "0.00000032349611286754",
+          "Parameter2": "-0.00033380319318133800",
+          "Parameter3": "0.31560750058756400000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "0.00000000006626762293",
+          "Parameter1": "0.00000009194756267447",
+          "Parameter2": "0.00006600374753288140",
+          "Parameter3": "0.12557640890662200000"
+        }
+      ]
+    },
+    {
+      "Function": 6,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "0.00000000000266710101",
+          "Parameter1": "0.00000008059669906413",
+          "Parameter2": "-0.00005290697451266000",
+          "Parameter3": "0.09890218539168570000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "-0.00000000000105788521",
+          "Parameter1": "0.00000010559145892187",
+          "Parameter2": "-0.00011009752918445900",
+          "Parameter3": "0.14570143214779300000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "-0.00000000000825761386",
+          "Parameter1": "0.00000016058128561849",
+          "Parameter2": "-0.00023561506626595000",
+          "Parameter3": "0.21394853996025700000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "-0.00000000000264138876",
+          "Parameter1": "0.00000011807858838612",
+          "Parameter2": "-0.00013799193998856900",
+          "Parameter3": "0.16016364323765800000"
+        }
+      ]
+    },
+    {
+      "Function": 7,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "-0.00000000010494381147",
+          "Parameter1": "0.00000077869201636136",
+          "Parameter2": "-0.00125525237340197000",
+          "Parameter3": "0.34791917840149600000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "-0.00000000009065935970",
+          "Parameter1": "0.00000065175612497294",
+          "Parameter2": "-0.00088395655601941100",
+          "Parameter3": "-0.00946141282472324000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "-0.00000000011652079432",
+          "Parameter1": "0.00000089064701689342",
+          "Parameter2": "-0.00160128208767836000",
+          "Parameter3": "0.68408620154892800000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "-0.00000000009307704585",
+          "Parameter1": "0.00000066705545295403",
+          "Parameter2": "-0.00090684818976981200",
+          "Parameter3": "-0.01261678614408360000"
+        }
+      ]
+    },
+    {
+      "Function": 8,
+      "LinearityParameter": [
+        {
+          "Channel": 0,
+          "Parameter0": "0.00000000176039304569",
+          "Parameter1": "-0.00001918524448491680",
+          "Parameter2": "0.07147269210718540000",
+          "Parameter3": "-89.64690537623320000000"
+        },
+        {
+          "Channel": 1,
+          "Parameter0": "0.00000000181606341372",
+          "Parameter1": "-0.00001979866142882450",
+          "Parameter2": "0.07372482408652650000",
+          "Parameter3": "-92.40247332975360000000"
+        },
+        {
+          "Channel": 2,
+          "Parameter0": "0.00000000167610023636",
+          "Parameter1": "-0.00001813613865954610",
+          "Parameter2": "0.06727905515325550000",
+          "Parameter3": "-84.20650625337240000000"
+        },
+        {
+          "Channel": 3,
+          "Parameter0": "0.00000000242767724394",
+          "Parameter1": "-0.00002659712432394440",
+          "Parameter2": "0.09890957239003380000",
+          "Parameter3": "-123.49316265456200000000"
+        }
+      ]
+    }
+  ],
+  "LinearityForFOD": {
+    "FOD_Linearity_R": "1",
+    "FOD_Linearity_G": "1",
+    "FOD_Linearity_B": "1",
+    "FOD_Linearity_C": "1"
+  },
+  "FusionLightBrightnesses": [
+    {
+      "Level": 0,
+      "Brightness": 4095
+    },
+    {
+      "Level": 1,
+      "Brightness": 1866
+    },
+    {
+      "Level": 2,
+      "Brightness": 1163
+    }
+  ],
+  "CZeroThresholdSegment": 1,
+  "CZeroThreshold": [
+    {
+      "Level": 0,
+      "CZeroMin": 0
+    },
+    {
+      "Level": 1,
+      "CZeroMin": 3500
+    }
+  ],
+  "LuxCoeffLirScreenOff": [
+    {
+      "Level": 0,
+      "ChannelR": "0.0",
+      "ChannelG": "0",
+      "ChannelB": "0.0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.027577347",
+      "ChannelG": "-0.019795689",
+      "ChannelB": "-0.020042165",
+      "ChannelC": "0.037043437"
+    }
+  ],
+  "LuxCoeffHirScreenOff": [
+    {
+      "Level": 0,
+      "ChannelR": "0.0",
+      "ChannelG": "0",
+      "ChannelB": "0.0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "0.002873897"
+    }
+  ],
+  "LuxCoeffSuperHirScreenOff": [
+    {
+      "Level": 0,
+      "ChannelR": "0",
+      "ChannelG": "0",
+      "ChannelB": "0",
+      "ChannelC": "0.010149491"
+    },
+    {
+      "Level": 1,
+      "ChannelR": "-0.007082678",
+      "ChannelG": "0.046938259",
+      "ChannelB": "-0.033955139",
+      "ChannelC": "-0.033955139"
+    }
+  ],
+  "ActiveScreenshotThresholdType": 6,
+  "ActiveScreenshotThreshold": [
+    {
+      "Level": 0,
+      "LuxRangeMin": -1,
+      "LuxRangeMax": 10,
+      "RawLuxMultipleUpperLimit": 4.140669,
+      "RawLuxMultipleLowerLimit": 0.241507
+    },
+    {
+      "Level": 1,
+      "LuxRangeMin": 10,
+      "LuxRangeMax": 20,
+      "RawLuxMultipleUpperLimit": 2.634475,
+      "RawLuxMultipleLowerLimit": 0.379582
+    },
+    {
+      "Level": 2,
+      "LuxRangeMin": 20,
+      "LuxRangeMax": 30,
+      "RawLuxMultipleUpperLimit": 2.758662,
+      "RawLuxMultipleLowerLimit": 0.362495
+    },
+    {
+      "Level": 3,
+      "LuxRangeMin": 30,
+      "LuxRangeMax": 50,
+      "RawLuxMultipleUpperLimit": 2.438313,
+      "RawLuxMultipleLowerLimit": 0.41012
+    },
+    {
+      "Level": 4,
+      "LuxRangeMin": 50,
+      "LuxRangeMax": 100,
+      "RawLuxMultipleUpperLimit": 1.911228,
+      "RawLuxMultipleLowerLimit": 0.523224
+    },
+    {
+      "Level": 5,
+      "LuxRangeMin": 100,
+      "LuxRangeMax": 200,
+      "RawLuxMultipleUpperLimit": 1.479887,
+      "RawLuxMultipleLowerLimit": 0.675727
+    },
+    {
+      "Level": 6,
+      "LuxRangeMin": 200,
+      "LuxRangeMax": 1000000,
+      "RawLuxMultipleUpperLimit": 1.0,
+      "RawLuxMultipleLowerLimit": 0.5
+    }
+  ],
+  "ChannelCountThresholdSegment": 0,
+  "ChannelCountThreshold": [
+    {
+      "Level": 0,
+      "RMax": -1,
+      "GMax": -1,
+      "BMax": -1,
+      "CMax": 3500
+    }
+  ],
+  "LuxCoeffLirChCountPolicy": [
+    {
+      "Level": 0,
+      "ChannelR": "0.0",
+      "ChannelG": "0",
+      "ChannelB": "0.0",
+      "ChannelC": "0.010149491"
+    }
+  ],
+  "LuxCoeffHirChCountPolicy": [
+    {
+      "Level": 0,
+      "ChannelR": "0.0",
+      "ChannelG": "0",
+      "ChannelB": "0.0",
+      "ChannelC": "0.010149491"
+    }
+  ],
+  "LuxCoeffSuperHirChCountPolicy": [
+    {
+      "Level": 0,
+      "ChannelR": "0.0",
+      "ChannelG": "0",
+      "ChannelB": "0.0",
+      "ChannelC": "0.010149491"
+    }
+  ],
+  "CommonConfig": {
+    "VersionCode": "2025121616",
+    "Project": "24885",
+    "Platform": "SM8735",
+    "LCDManufacture": {
+      "ManufactureId": 1
+    },
+    "SensorModule": {
+      "SensorModuleId": 3
+    },
+    "ApolloBrightnessSupported": false,
+    "ApolloBrightnessMax": 4675,
+    "NormalModeBrightnessMax": 3515,
+    "BrightnessMax": 4095,
+    "CWBSupported": true,
+    "ScreenshotThreadSupported": false,
+    "ScreenShotRect": {
+      "LeftTopX": 755,
+      "LeftTopY": 56,
+      "RightBottomX": 800,
+      "RightBottomY": 106
+    },
+    "ScreenResolution": {
+      "Width": 1272,
+      "Height": 2772
+    },
+    "ScreenPanel": {
+      "ScreenPanelID": 0,
+      "ScreenPanelDescription": "Main"
+    },
+    "TriggerScreenShotDelay": 2000,
+    "ValidEventPeriod": 90,
+    "SamplePeriodMillis": 200,
+    "SmoothQueueSupported": false,
+    "LowLightAccuracy": 2.0,
+    "FusionRGBSupported": true,
+    "FixInvalidBLeakEnabled": false,
+    "RawLuxTriggerCompensateSupported": false,
+    "ScreenOffCalLuxSupported": true,
+    "ActiveScreenshotThresholdSupported": true,
+    "FODForceSFScreenShotSupported": false,
+    "FODLinearityParasSegmentSupported": false,
+    "FODCWBWithMaxBrightnessSupported": false,
+    "MaxBrightnessForFOD": 3349,
+    "ScreenshotMatchImproveSupported": true,
+    "CWBScreenshotCalDelay": -1249950,
+    "CWBScreenshotCalDelay90": 1249950,
+    "CWBScreenshotCalDelay60": 6333080,
+    "SamplePeriodFor60": 16666000,
+    "CWBScreenshotPeriod": 240,
+    "CWBScreenshotMatchRatioThreshold": 0.55,
+    "SFScreenshotCalDelay": 0,
+    "SFScreenshotCalDelay90": 3333333,
+    "SFScreenshotCalDelay60": 0,
+    "SFScreenshotPeriod": 240,
+    "SFScreenshotMatchRatioThreshold": 0.0,
+    "ChannelCountPolicySupported": true,
+    "SupportCWBScreenshotWeighted": false,
+    "IRRatioFormulaType": 0,
+    "MedianFilteringSupported": true,
+    "LuxFilterNum": 8,
+    "LuxFilterIndex": -1,
+    "LuxDeltaMax": 60,
+    "CCTQuadraticAlgoSupported": false,
+    "SupportScreenshotAlgorithm_V2_1": false,
+    "BlackFrame30Support": false
+  }
+}
