@@ -21,7 +21,6 @@ $(call add-radio-file-sha1-checked,radio/imagefv.img,47c4c87d5e012f9f50af2808319
 $(call add-radio-file-sha1-checked,radio/keymaster.img,15fa30195cbf00440a69bff33213d24887c7be7b)
 $(call add-radio-file-sha1-checked,radio/modem.img,764bc2df9349f0c2b3b792dcc1375bdf36dff3f1)
 $(call add-radio-file-sha1-checked,radio/oplus_sec.img,00d7b5c8f2ca7f8dc192ca449447cdad9df2cdf7)
-$(call add-radio-file-sha1-checked,radio/pvmfw.img,25b0645fe33fb7723e3325888eae8195bbe98ed6)
 $(call add-radio-file-sha1-checked,radio/qupfw.img,6c592b53d9d9417afa3808d16df9ba13f80b7e3e)
 $(call add-radio-file-sha1-checked,radio/shrm.img,9cdd492b1a5dd24a534d883183dd577a4a1aab48)
 $(call add-radio-file-sha1-checked,radio/soccp_dcd.img,2f60a49af1a7b44c22da7a51ec2941a9fb192048)

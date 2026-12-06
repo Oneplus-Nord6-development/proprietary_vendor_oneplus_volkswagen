@@ -18,7 +18,6 @@ AB_OTA_PARTITIONS += \
     keymaster \
     modem \
     oplus_sec \
-    pvmfw \
     qupfw \
     shrm \
     soccp_dcd \
